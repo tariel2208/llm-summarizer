@@ -1,0 +1,16 @@
+# Sirlər — HEÇ VAXT commit edilməməlidir
+.env
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+*.egg-info/
+
+# Loglar (nümunə log-lar istisna olmaqla, bax logs/README.md)
+logs/usage_log.jsonl
+
+# IDE
+.vscode/
+.idea/
